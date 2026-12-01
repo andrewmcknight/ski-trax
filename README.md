@@ -5,7 +5,6 @@ Ski-Trax is an embedded tracking node built around the Heltec WiFi LoRa 32 V3. T
 
 <p align="center">
   <img src="images/ski-trax-in-hand.png" width="48%" alt="Ski-Trax handheld device">
-  <img src="images/ski-trax-in-snow.png" width="48%" alt="Ski-Trax in the snow">
 </p>
 
 ## Hardware Stack
@@ -41,8 +40,8 @@ Custom two-layer PCB designed in KiCad to integrate the Heltec board, sensors, d
 ### Enclosure and Assembly
 
 <p align="center">
-  <img src="images/ski-trax-case-animation.gif" width="48%" alt="Enclosure design animation">
-  <img src="images/ski-trax-internals.png" width="48%" alt="Internal electronics and assembly">
+  <img src="images/ski-trax-case-animation.gif" width="38%" alt="Enclosure design animation">
+  <img src="images/ski-trax-internals.png" width="52%" alt="Internal electronics and assembly">
 </p>
 
 ## Pin Assignments
