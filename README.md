@@ -33,15 +33,15 @@ Custom two-layer PCB designed in KiCad to integrate the Heltec board, sensors, d
 </p>
 
 <p align="center">
-  <img src="images/ski-trax-pcb.png" width="48%" alt="KiCad PCB design">
+  <img src="images/ski-trax-pcb.png" width="38%" alt="KiCad PCB design">
   <img src="images/ski-trax-pcbs-on-table.png" width="48%" alt="Fabricated PCBs">
 </p>
 
 ### Enclosure and Assembly
 
 <p align="center">
-  <img src="images/ski-trax-case-animation.gif" width="38%" alt="Enclosure design animation">
-  <img src="images/ski-trax-internals.png" width="52%" alt="Internal electronics and assembly">
+  <img src="images/ski-trax-case-animation.gif" width="42%" alt="Enclosure design animation">
+  <img src="images/ski-trax-internals.png" width="48" alt="Internal electronics and assembly">
 </p>
 
 ## Pin Assignments
